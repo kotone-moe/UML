@@ -29280,7 +29280,7 @@
                         "$ref": "activity-49d6a6dca8ec4a188ae743b6e7e51625"
                       },
                       "edgePosition": 1,
-                      "text": "[рейсов нет]"
+                      "text": "[else]"
                     },
                     {
                       "_type": "EdgeLabelView",
@@ -29755,7 +29755,7 @@
                         "$ref": "activity-ccdb06d6ddcc45ef999e7ada1afebc25"
                       },
                       "edgePosition": 1,
-                      "text": "[без промокода]"
+                      "text": "[else]"
                     },
                     {
                       "_type": "EdgeLabelView",
@@ -30230,7 +30230,7 @@
                         "$ref": "activity-bfb8ed2947f84874b9063725b70fec9f"
                       },
                       "edgePosition": 1,
-                      "text": "[оформление невозможно]"
+                      "text": "[else]"
                     },
                     {
                       "_type": "EdgeLabelView",
@@ -30735,8 +30735,8 @@
               "target": {
                 "$ref": "activity-47c14a4661d54c0b97d2a406e349ceee"
               },
-              "documentation": "При условии «рейсов нет» управление передаётся к узлу «Сообщить об отсутствии рейсов».",
-              "guard": "рейсов нет"
+              "documentation": "Ветвь по умолчанию. При условии «рейсов нет» управление передаётся к узлу «Сообщить об отсутствии рейсов».",
+              "guard": "else"
             },
             {
               "_type": "UMLControlFlow",
@@ -30808,8 +30808,8 @@
               "target": {
                 "$ref": "activity-bb93f267828543698c5879b672cb18ff"
               },
-              "documentation": "При условии «без промокода» управление передаётся к узлу «слияние ветвей».",
-              "guard": "без промокода"
+              "documentation": "Ветвь по умолчанию. При условии «без промокода» управление передаётся к узлу «слияние ветвей».",
+              "guard": "else"
             },
             {
               "_type": "UMLControlFlow",
@@ -30879,8 +30879,8 @@
               "target": {
                 "$ref": "activity-f45f8f7795fe4e6abede5ab15f4f13a8"
               },
-              "documentation": "При условии «оформление невозможно» управление передаётся к узлу «Показать причину отказа».",
-              "guard": "оформление невозможно"
+              "documentation": "Ветвь по умолчанию. При условии «оформление невозможно» управление передаётся к узлу «Показать причину отказа».",
+              "guard": "else"
             },
             {
               "_type": "UMLControlFlow",
@@ -32853,7 +32853,7 @@
                         "$ref": "activity-700c82c58dd1462aa8ee77f3f4782703"
                       },
                       "edgePosition": 1,
-                      "text": "[оплата недоступна]"
+                      "text": "[else]"
                     },
                     {
                       "_type": "EdgeLabelView",
@@ -33898,7 +33898,7 @@
                         "$ref": "activity-90971bc34e974fda97b6e45277275f7b"
                       },
                       "edgePosition": 1,
-                      "text": "[платёж отклонён]"
+                      "text": "[else]"
                     },
                     {
                       "_type": "EdgeLabelView",
@@ -34183,7 +34183,7 @@
                         "$ref": "activity-4c64079305d24f14b5642e2de5dce709"
                       },
                       "edgePosition": 1,
-                      "text": "[завершить]"
+                      "text": "[else]"
                     },
                     {
                       "_type": "EdgeLabelView",
@@ -34308,8 +34308,8 @@
               "target": {
                 "$ref": "activity-e8501f2de40b402d9b33bd27a8d95c06"
               },
-              "documentation": "При условии «оплата недоступна» управление передаётся к узлу «Сообщить о недоступности оплаты».",
-              "guard": "оплата недоступна"
+              "documentation": "Ветвь по умолчанию. При условии «оплата недоступна» управление передаётся к узлу «Сообщить о недоступности оплаты».",
+              "guard": "else"
             },
             {
               "_type": "UMLControlFlow",
@@ -34465,8 +34465,8 @@
               "target": {
                 "$ref": "activity-a7aaf768c1454743aced0849daad2447"
               },
-              "documentation": "При условии «платёж отклонён» управление передаётся к узлу «Выбрать повтор оплаты или выход».",
-              "guard": "платёж отклонён"
+              "documentation": "Ветвь по умолчанию. При условии «платёж отклонён» управление передаётся к узлу «Выбрать повтор оплаты или выход».",
+              "guard": "else"
             },
             {
               "_type": "UMLControlFlow",
@@ -34509,8 +34509,8 @@
               "target": {
                 "$ref": "activity-d6c1afc051af49a9b84d3b5c4997b411"
               },
-              "documentation": "При условии «завершить» управление передаётся к узлу «завершение».",
-              "guard": "завершить"
+              "documentation": "Ветвь по умолчанию. При условии «завершить» управление передаётся к узлу «завершение».",
+              "guard": "else"
             }
           ],
           "groups": [
@@ -34767,8 +34767,8 @@
                   "font": "Arial;13;0",
                   "left": 28,
                   "top": 28,
-                  "width": 401,
-                  "height": 382,
+                  "width": 705,
+                  "height": 500,
                   "nameLabel": {
                     "$ref": "activity-6754c2332b3b48bf91bd39b41e715734"
                   },
@@ -34785,6 +34785,15 @@
                     },
                     {
                       "$ref": "activity-446c4b570015460da27042f0fd027204"
+                    },
+                    {
+                      "$ref": "ticket-revision-2"
+                    },
+                    {
+                      "$ref": "ticket-revision-4"
+                    },
+                    {
+                      "$ref": "ticket-revision-11"
                     }
                   ]
                 },
@@ -34799,7 +34808,7 @@
                   },
                   "containerChangeable": true,
                   "font": "Arial;13;0",
-                  "left": 218,
+                  "left": 370,
                   "top": 90,
                   "width": 20,
                   "height": 20,
@@ -34901,8 +34910,8 @@
                   ],
                   "font": "Arial;13;0",
                   "containerChangeable": true,
-                  "left": 92,
-                  "top": 165,
+                  "left": 75,
+                  "top": 214,
                   "width": 272,
                   "height": 58,
                   "nameCompartment": {
@@ -35008,8 +35017,8 @@
                   ],
                   "font": "Arial;13;0",
                   "containerChangeable": true,
-                  "left": 104,
-                  "top": 259,
+                  "left": 256,
+                  "top": 365,
                   "width": 248,
                   "height": 58,
                   "nameCompartment": {
@@ -35032,8 +35041,8 @@
                   },
                   "containerChangeable": true,
                   "font": "Arial;13;0",
-                  "left": 215,
-                  "top": 369,
+                  "left": 367,
+                  "top": 457,
                   "width": 26,
                   "height": 26,
                   "containerView": {
@@ -35041,23 +35050,168 @@
                   }
                 },
                 {
-                  "_type": "UMLControlFlowView",
-                  "_id": "activity-26739a497800463fba2f4d068855a43c",
+                  "_type": "UMLControlNodeView",
+                  "_id": "ticket-revision-2",
                   "_parent": {
                     "$ref": "activity-424a9c4bb3f741cf928def4c8e79603b"
                   },
                   "model": {
-                    "$ref": "activity-68f100257ae04687bb35e18331bd00b5"
+                    "$ref": "ticket-revision-1"
+                  },
+                  "containerChangeable": true,
+                  "font": "Arial;13;0",
+                  "left": 204,
+                  "top": 165,
+                  "width": 352,
+                  "height": 6,
+                  "containerView": {
+                    "$ref": "activity-42bb662b89b440db8ca89ebb64ec6eba"
+                  }
+                },
+                {
+                  "_type": "UMLActionView",
+                  "_id": "ticket-revision-4",
+                  "_parent": {
+                    "$ref": "activity-424a9c4bb3f741cf928def4c8e79603b"
+                  },
+                  "model": {
+                    "$ref": "ticket-revision-3"
+                  },
+                  "subViews": [
+                    {
+                      "_type": "UMLNameCompartmentView",
+                      "_id": "ticket-revision-5",
+                      "_parent": {
+                        "$ref": "ticket-revision-4"
+                      },
+                      "model": {
+                        "$ref": "ticket-revision-3"
+                      },
+                      "subViews": [
+                        {
+                          "_type": "LabelView",
+                          "_id": "ticket-revision-6",
+                          "_parent": {
+                            "$ref": "ticket-revision-5"
+                          },
+                          "visible": false,
+                          "font": "Arial;13;0",
+                          "left": -16,
+                          "top": -176,
+                          "height": 13
+                        },
+                        {
+                          "_type": "LabelView",
+                          "_id": "ticket-revision-7",
+                          "_parent": {
+                            "$ref": "ticket-revision-5"
+                          },
+                          "font": "Arial;13;1",
+                          "left": 253,
+                          "top": 111,
+                          "width": 91.74267578125,
+                          "height": 13,
+                          "text": "Подготовить квитанцию об оплате"
+                        },
+                        {
+                          "_type": "LabelView",
+                          "_id": "ticket-revision-8",
+                          "_parent": {
+                            "$ref": "ticket-revision-5"
+                          },
+                          "visible": false,
+                          "font": "Arial;13;0",
+                          "left": -16,
+                          "top": -176,
+                          "width": 86.6708984375,
+                          "height": 13,
+                          "text": "(from Activity1)"
+                        },
+                        {
+                          "_type": "LabelView",
+                          "_id": "ticket-revision-9",
+                          "_parent": {
+                            "$ref": "ticket-revision-5"
+                          },
+                          "visible": false,
+                          "font": "Arial;13;0",
+                          "left": -16,
+                          "top": -176,
+                          "height": 13,
+                          "horizontalAlignment": 1
+                        }
+                      ],
+                      "font": "Arial;13;0",
+                      "left": 248,
+                      "top": 104,
+                      "width": 101.74267578125,
+                      "height": 25,
+                      "stereotypeLabel": {
+                        "$ref": "ticket-revision-6"
+                      },
+                      "nameLabel": {
+                        "$ref": "ticket-revision-7"
+                      },
+                      "namespaceLabel": {
+                        "$ref": "ticket-revision-8"
+                      },
+                      "propertyLabel": {
+                        "$ref": "ticket-revision-9"
+                      }
+                    }
+                  ],
+                  "font": "Arial;13;0",
+                  "containerChangeable": true,
+                  "left": 411,
+                  "top": 214,
+                  "width": 278,
+                  "height": 58,
+                  "nameCompartment": {
+                    "$ref": "ticket-revision-5"
+                  },
+                  "fillColor": "#f1f6fc",
+                  "wordWrap": true,
+                  "containerView": {
+                    "$ref": "activity-42bb662b89b440db8ca89ebb64ec6eba"
+                  }
+                },
+                {
+                  "_type": "UMLControlNodeView",
+                  "_id": "ticket-revision-11",
+                  "_parent": {
+                    "$ref": "activity-424a9c4bb3f741cf928def4c8e79603b"
+                  },
+                  "model": {
+                    "$ref": "ticket-revision-10"
+                  },
+                  "containerChangeable": true,
+                  "font": "Arial;13;0",
+                  "left": 204,
+                  "top": 315,
+                  "width": 352,
+                  "height": 6,
+                  "containerView": {
+                    "$ref": "activity-42bb662b89b440db8ca89ebb64ec6eba"
+                  }
+                },
+                {
+                  "_type": "UMLControlFlowView",
+                  "_id": "ticket-revision-13",
+                  "_parent": {
+                    "$ref": "activity-424a9c4bb3f741cf928def4c8e79603b"
+                  },
+                  "model": {
+                    "$ref": "ticket-revision-12"
                   },
                   "subViews": [
                     {
                       "_type": "EdgeLabelView",
-                      "_id": "activity-a594b49aff0043f7abdea63d1fc35452",
+                      "_id": "ticket-revision-14",
                       "_parent": {
-                        "$ref": "activity-26739a497800463fba2f4d068855a43c"
+                        "$ref": "ticket-revision-13"
                       },
                       "model": {
-                        "$ref": "activity-68f100257ae04687bb35e18331bd00b5"
+                        "$ref": "ticket-revision-12"
                       },
                       "visible": false,
                       "font": "Arial;13;0",
@@ -35067,19 +35221,19 @@
                       "alpha": 1.5707963267948966,
                       "distance": 19,
                       "hostEdge": {
-                        "$ref": "activity-26739a497800463fba2f4d068855a43c"
+                        "$ref": "ticket-revision-13"
                       },
                       "edgePosition": 1,
                       "text": ""
                     },
                     {
                       "_type": "EdgeLabelView",
-                      "_id": "activity-8b1f3781115b4176ad8bdcf92c2f91e4",
+                      "_id": "ticket-revision-15",
                       "_parent": {
-                        "$ref": "activity-26739a497800463fba2f4d068855a43c"
+                        "$ref": "ticket-revision-13"
                       },
                       "model": {
-                        "$ref": "activity-68f100257ae04687bb35e18331bd00b5"
+                        "$ref": "ticket-revision-12"
                       },
                       "visible": null,
                       "font": "Arial;13;0",
@@ -35089,18 +35243,18 @@
                       "alpha": 1.5707963267948966,
                       "distance": 30,
                       "hostEdge": {
-                        "$ref": "activity-26739a497800463fba2f4d068855a43c"
+                        "$ref": "ticket-revision-13"
                       },
                       "edgePosition": 1
                     },
                     {
                       "_type": "EdgeLabelView",
-                      "_id": "activity-1393394f097840cab11281eb668a77b7",
+                      "_id": "ticket-revision-16",
                       "_parent": {
-                        "$ref": "activity-26739a497800463fba2f4d068855a43c"
+                        "$ref": "ticket-revision-13"
                       },
                       "model": {
-                        "$ref": "activity-68f100257ae04687bb35e18331bd00b5"
+                        "$ref": "ticket-revision-12"
                       },
                       "visible": false,
                       "font": "Arial;13;0",
@@ -35110,26 +35264,26 @@
                       "alpha": -1.5707963267948966,
                       "distance": 15,
                       "hostEdge": {
-                        "$ref": "activity-26739a497800463fba2f4d068855a43c"
+                        "$ref": "ticket-revision-13"
                       },
                       "edgePosition": 1
                     }
                   ],
                   "font": "Arial;13;0",
                   "lineStyle": 0,
-                  "points": "228:100;228:194",
+                  "points": "380:100;380:168",
                   "showVisibility": true,
                   "nameLabel": {
-                    "$ref": "activity-a594b49aff0043f7abdea63d1fc35452"
+                    "$ref": "ticket-revision-14"
                   },
                   "stereotypeLabel": {
-                    "$ref": "activity-8b1f3781115b4176ad8bdcf92c2f91e4"
+                    "$ref": "ticket-revision-15"
                   },
                   "propertyLabel": {
-                    "$ref": "activity-1393394f097840cab11281eb668a77b7"
+                    "$ref": "ticket-revision-16"
                   },
                   "head": {
-                    "$ref": "activity-08bfeb26e33444b0b392c24ad7966182"
+                    "$ref": "ticket-revision-2"
                   },
                   "tail": {
                     "$ref": "activity-19f65c014cfe4b5a9a75cdf71d9735dd"
@@ -35137,22 +35291,22 @@
                 },
                 {
                   "_type": "UMLControlFlowView",
-                  "_id": "activity-05c89c97eaed47c5a26fd3adaca92501",
+                  "_id": "ticket-revision-18",
                   "_parent": {
                     "$ref": "activity-424a9c4bb3f741cf928def4c8e79603b"
                   },
                   "model": {
-                    "$ref": "activity-bf359350416240e58b99d38c10ebe98c"
+                    "$ref": "ticket-revision-17"
                   },
                   "subViews": [
                     {
                       "_type": "EdgeLabelView",
-                      "_id": "activity-1d807ccb3a434daf877cbf68395aeaf0",
+                      "_id": "ticket-revision-19",
                       "_parent": {
-                        "$ref": "activity-05c89c97eaed47c5a26fd3adaca92501"
+                        "$ref": "ticket-revision-18"
                       },
                       "model": {
-                        "$ref": "activity-bf359350416240e58b99d38c10ebe98c"
+                        "$ref": "ticket-revision-17"
                       },
                       "visible": false,
                       "font": "Arial;13;0",
@@ -35162,19 +35316,19 @@
                       "alpha": 1.5707963267948966,
                       "distance": 19,
                       "hostEdge": {
-                        "$ref": "activity-05c89c97eaed47c5a26fd3adaca92501"
+                        "$ref": "ticket-revision-18"
                       },
                       "edgePosition": 1,
                       "text": ""
                     },
                     {
                       "_type": "EdgeLabelView",
-                      "_id": "activity-ec6b38d2c47945a2a3f2aba43d508996",
+                      "_id": "ticket-revision-20",
                       "_parent": {
-                        "$ref": "activity-05c89c97eaed47c5a26fd3adaca92501"
+                        "$ref": "ticket-revision-18"
                       },
                       "model": {
-                        "$ref": "activity-bf359350416240e58b99d38c10ebe98c"
+                        "$ref": "ticket-revision-17"
                       },
                       "visible": null,
                       "font": "Arial;13;0",
@@ -35184,18 +35338,18 @@
                       "alpha": 1.5707963267948966,
                       "distance": 30,
                       "hostEdge": {
-                        "$ref": "activity-05c89c97eaed47c5a26fd3adaca92501"
+                        "$ref": "ticket-revision-18"
                       },
                       "edgePosition": 1
                     },
                     {
                       "_type": "EdgeLabelView",
-                      "_id": "activity-b0cc93feff1e444ab71698fdba7f810b",
+                      "_id": "ticket-revision-21",
                       "_parent": {
-                        "$ref": "activity-05c89c97eaed47c5a26fd3adaca92501"
+                        "$ref": "ticket-revision-18"
                       },
                       "model": {
-                        "$ref": "activity-bf359350416240e58b99d38c10ebe98c"
+                        "$ref": "ticket-revision-17"
                       },
                       "visible": false,
                       "font": "Arial;13;0",
@@ -35205,26 +35359,216 @@
                       "alpha": -1.5707963267948966,
                       "distance": 15,
                       "hostEdge": {
-                        "$ref": "activity-05c89c97eaed47c5a26fd3adaca92501"
+                        "$ref": "ticket-revision-18"
                       },
                       "edgePosition": 1
                     }
                   ],
                   "font": "Arial;13;0",
                   "lineStyle": 0,
-                  "points": "228:194;228:288",
+                  "points": "211:168;211:243",
                   "showVisibility": true,
                   "nameLabel": {
-                    "$ref": "activity-1d807ccb3a434daf877cbf68395aeaf0"
+                    "$ref": "ticket-revision-19"
                   },
                   "stereotypeLabel": {
-                    "$ref": "activity-ec6b38d2c47945a2a3f2aba43d508996"
+                    "$ref": "ticket-revision-20"
                   },
                   "propertyLabel": {
-                    "$ref": "activity-b0cc93feff1e444ab71698fdba7f810b"
+                    "$ref": "ticket-revision-21"
                   },
                   "head": {
-                    "$ref": "activity-3331ffb9724f4f78ba911440471d6bb4"
+                    "$ref": "activity-08bfeb26e33444b0b392c24ad7966182"
+                  },
+                  "tail": {
+                    "$ref": "ticket-revision-2"
+                  }
+                },
+                {
+                  "_type": "UMLControlFlowView",
+                  "_id": "ticket-revision-23",
+                  "_parent": {
+                    "$ref": "activity-424a9c4bb3f741cf928def4c8e79603b"
+                  },
+                  "model": {
+                    "$ref": "ticket-revision-22"
+                  },
+                  "subViews": [
+                    {
+                      "_type": "EdgeLabelView",
+                      "_id": "ticket-revision-24",
+                      "_parent": {
+                        "$ref": "ticket-revision-23"
+                      },
+                      "model": {
+                        "$ref": "ticket-revision-22"
+                      },
+                      "visible": false,
+                      "font": "Arial;13;0",
+                      "left": 438,
+                      "top": 103,
+                      "height": 13,
+                      "alpha": 1.5707963267948966,
+                      "distance": 19,
+                      "hostEdge": {
+                        "$ref": "ticket-revision-23"
+                      },
+                      "edgePosition": 1,
+                      "text": ""
+                    },
+                    {
+                      "_type": "EdgeLabelView",
+                      "_id": "ticket-revision-25",
+                      "_parent": {
+                        "$ref": "ticket-revision-23"
+                      },
+                      "model": {
+                        "$ref": "ticket-revision-22"
+                      },
+                      "visible": null,
+                      "font": "Arial;13;0",
+                      "left": 438,
+                      "top": 88,
+                      "height": 13,
+                      "alpha": 1.5707963267948966,
+                      "distance": 30,
+                      "hostEdge": {
+                        "$ref": "ticket-revision-23"
+                      },
+                      "edgePosition": 1
+                    },
+                    {
+                      "_type": "EdgeLabelView",
+                      "_id": "ticket-revision-26",
+                      "_parent": {
+                        "$ref": "ticket-revision-23"
+                      },
+                      "model": {
+                        "$ref": "ticket-revision-22"
+                      },
+                      "visible": false,
+                      "font": "Arial;13;0",
+                      "left": 438,
+                      "top": 133,
+                      "height": 13,
+                      "alpha": -1.5707963267948966,
+                      "distance": 15,
+                      "hostEdge": {
+                        "$ref": "ticket-revision-23"
+                      },
+                      "edgePosition": 1
+                    }
+                  ],
+                  "font": "Arial;13;0",
+                  "lineStyle": 0,
+                  "points": "550:168;550:243",
+                  "showVisibility": true,
+                  "nameLabel": {
+                    "$ref": "ticket-revision-24"
+                  },
+                  "stereotypeLabel": {
+                    "$ref": "ticket-revision-25"
+                  },
+                  "propertyLabel": {
+                    "$ref": "ticket-revision-26"
+                  },
+                  "head": {
+                    "$ref": "ticket-revision-4"
+                  },
+                  "tail": {
+                    "$ref": "ticket-revision-2"
+                  }
+                },
+                {
+                  "_type": "UMLControlFlowView",
+                  "_id": "ticket-revision-28",
+                  "_parent": {
+                    "$ref": "activity-424a9c4bb3f741cf928def4c8e79603b"
+                  },
+                  "model": {
+                    "$ref": "ticket-revision-27"
+                  },
+                  "subViews": [
+                    {
+                      "_type": "EdgeLabelView",
+                      "_id": "ticket-revision-29",
+                      "_parent": {
+                        "$ref": "ticket-revision-28"
+                      },
+                      "model": {
+                        "$ref": "ticket-revision-27"
+                      },
+                      "visible": false,
+                      "font": "Arial;13;0",
+                      "left": 438,
+                      "top": 103,
+                      "height": 13,
+                      "alpha": 1.5707963267948966,
+                      "distance": 19,
+                      "hostEdge": {
+                        "$ref": "ticket-revision-28"
+                      },
+                      "edgePosition": 1,
+                      "text": ""
+                    },
+                    {
+                      "_type": "EdgeLabelView",
+                      "_id": "ticket-revision-30",
+                      "_parent": {
+                        "$ref": "ticket-revision-28"
+                      },
+                      "model": {
+                        "$ref": "ticket-revision-27"
+                      },
+                      "visible": null,
+                      "font": "Arial;13;0",
+                      "left": 438,
+                      "top": 88,
+                      "height": 13,
+                      "alpha": 1.5707963267948966,
+                      "distance": 30,
+                      "hostEdge": {
+                        "$ref": "ticket-revision-28"
+                      },
+                      "edgePosition": 1
+                    },
+                    {
+                      "_type": "EdgeLabelView",
+                      "_id": "ticket-revision-31",
+                      "_parent": {
+                        "$ref": "ticket-revision-28"
+                      },
+                      "model": {
+                        "$ref": "ticket-revision-27"
+                      },
+                      "visible": false,
+                      "font": "Arial;13;0",
+                      "left": 438,
+                      "top": 133,
+                      "height": 13,
+                      "alpha": -1.5707963267948966,
+                      "distance": 15,
+                      "hostEdge": {
+                        "$ref": "ticket-revision-28"
+                      },
+                      "edgePosition": 1
+                    }
+                  ],
+                  "font": "Arial;13;0",
+                  "lineStyle": 0,
+                  "points": "211:243;211:318",
+                  "showVisibility": true,
+                  "nameLabel": {
+                    "$ref": "ticket-revision-29"
+                  },
+                  "stereotypeLabel": {
+                    "$ref": "ticket-revision-30"
+                  },
+                  "propertyLabel": {
+                    "$ref": "ticket-revision-31"
+                  },
+                  "head": {
+                    "$ref": "ticket-revision-11"
                   },
                   "tail": {
                     "$ref": "activity-08bfeb26e33444b0b392c24ad7966182"
@@ -35232,22 +35576,22 @@
                 },
                 {
                   "_type": "UMLControlFlowView",
-                  "_id": "activity-71801ab7c488495c986be7a428cc8f6b",
+                  "_id": "ticket-revision-33",
                   "_parent": {
                     "$ref": "activity-424a9c4bb3f741cf928def4c8e79603b"
                   },
                   "model": {
-                    "$ref": "activity-fc9201c2a6d442a0a0b9a6355a458f81"
+                    "$ref": "ticket-revision-32"
                   },
                   "subViews": [
                     {
                       "_type": "EdgeLabelView",
-                      "_id": "activity-6d93815e5c8a43858a5759ae2fda09a3",
+                      "_id": "ticket-revision-34",
                       "_parent": {
-                        "$ref": "activity-71801ab7c488495c986be7a428cc8f6b"
+                        "$ref": "ticket-revision-33"
                       },
                       "model": {
-                        "$ref": "activity-fc9201c2a6d442a0a0b9a6355a458f81"
+                        "$ref": "ticket-revision-32"
                       },
                       "visible": false,
                       "font": "Arial;13;0",
@@ -35257,19 +35601,19 @@
                       "alpha": 1.5707963267948966,
                       "distance": 19,
                       "hostEdge": {
-                        "$ref": "activity-71801ab7c488495c986be7a428cc8f6b"
+                        "$ref": "ticket-revision-33"
                       },
                       "edgePosition": 1,
                       "text": ""
                     },
                     {
                       "_type": "EdgeLabelView",
-                      "_id": "activity-b971fe71c6424e8292b646d20f21812f",
+                      "_id": "ticket-revision-35",
                       "_parent": {
-                        "$ref": "activity-71801ab7c488495c986be7a428cc8f6b"
+                        "$ref": "ticket-revision-33"
                       },
                       "model": {
-                        "$ref": "activity-fc9201c2a6d442a0a0b9a6355a458f81"
+                        "$ref": "ticket-revision-32"
                       },
                       "visible": null,
                       "font": "Arial;13;0",
@@ -35279,18 +35623,18 @@
                       "alpha": 1.5707963267948966,
                       "distance": 30,
                       "hostEdge": {
-                        "$ref": "activity-71801ab7c488495c986be7a428cc8f6b"
+                        "$ref": "ticket-revision-33"
                       },
                       "edgePosition": 1
                     },
                     {
                       "_type": "EdgeLabelView",
-                      "_id": "activity-4e4876ba0d69485495940c33b1b71f9d",
+                      "_id": "ticket-revision-36",
                       "_parent": {
-                        "$ref": "activity-71801ab7c488495c986be7a428cc8f6b"
+                        "$ref": "ticket-revision-33"
                       },
                       "model": {
-                        "$ref": "activity-fc9201c2a6d442a0a0b9a6355a458f81"
+                        "$ref": "ticket-revision-32"
                       },
                       "visible": false,
                       "font": "Arial;13;0",
@@ -35300,23 +35644,213 @@
                       "alpha": -1.5707963267948966,
                       "distance": 15,
                       "hostEdge": {
-                        "$ref": "activity-71801ab7c488495c986be7a428cc8f6b"
+                        "$ref": "ticket-revision-33"
                       },
                       "edgePosition": 1
                     }
                   ],
                   "font": "Arial;13;0",
                   "lineStyle": 0,
-                  "points": "228:288;228:382",
+                  "points": "550:243;550:318",
                   "showVisibility": true,
                   "nameLabel": {
-                    "$ref": "activity-6d93815e5c8a43858a5759ae2fda09a3"
+                    "$ref": "ticket-revision-34"
                   },
                   "stereotypeLabel": {
-                    "$ref": "activity-b971fe71c6424e8292b646d20f21812f"
+                    "$ref": "ticket-revision-35"
                   },
                   "propertyLabel": {
-                    "$ref": "activity-4e4876ba0d69485495940c33b1b71f9d"
+                    "$ref": "ticket-revision-36"
+                  },
+                  "head": {
+                    "$ref": "ticket-revision-11"
+                  },
+                  "tail": {
+                    "$ref": "ticket-revision-4"
+                  }
+                },
+                {
+                  "_type": "UMLControlFlowView",
+                  "_id": "ticket-revision-38",
+                  "_parent": {
+                    "$ref": "activity-424a9c4bb3f741cf928def4c8e79603b"
+                  },
+                  "model": {
+                    "$ref": "ticket-revision-37"
+                  },
+                  "subViews": [
+                    {
+                      "_type": "EdgeLabelView",
+                      "_id": "ticket-revision-39",
+                      "_parent": {
+                        "$ref": "ticket-revision-38"
+                      },
+                      "model": {
+                        "$ref": "ticket-revision-37"
+                      },
+                      "visible": false,
+                      "font": "Arial;13;0",
+                      "left": 438,
+                      "top": 103,
+                      "height": 13,
+                      "alpha": 1.5707963267948966,
+                      "distance": 19,
+                      "hostEdge": {
+                        "$ref": "ticket-revision-38"
+                      },
+                      "edgePosition": 1,
+                      "text": ""
+                    },
+                    {
+                      "_type": "EdgeLabelView",
+                      "_id": "ticket-revision-40",
+                      "_parent": {
+                        "$ref": "ticket-revision-38"
+                      },
+                      "model": {
+                        "$ref": "ticket-revision-37"
+                      },
+                      "visible": null,
+                      "font": "Arial;13;0",
+                      "left": 438,
+                      "top": 88,
+                      "height": 13,
+                      "alpha": 1.5707963267948966,
+                      "distance": 30,
+                      "hostEdge": {
+                        "$ref": "ticket-revision-38"
+                      },
+                      "edgePosition": 1
+                    },
+                    {
+                      "_type": "EdgeLabelView",
+                      "_id": "ticket-revision-41",
+                      "_parent": {
+                        "$ref": "ticket-revision-38"
+                      },
+                      "model": {
+                        "$ref": "ticket-revision-37"
+                      },
+                      "visible": false,
+                      "font": "Arial;13;0",
+                      "left": 438,
+                      "top": 133,
+                      "height": 13,
+                      "alpha": -1.5707963267948966,
+                      "distance": 15,
+                      "hostEdge": {
+                        "$ref": "ticket-revision-38"
+                      },
+                      "edgePosition": 1
+                    }
+                  ],
+                  "font": "Arial;13;0",
+                  "lineStyle": 0,
+                  "points": "380:318;380:394",
+                  "showVisibility": true,
+                  "nameLabel": {
+                    "$ref": "ticket-revision-39"
+                  },
+                  "stereotypeLabel": {
+                    "$ref": "ticket-revision-40"
+                  },
+                  "propertyLabel": {
+                    "$ref": "ticket-revision-41"
+                  },
+                  "head": {
+                    "$ref": "activity-3331ffb9724f4f78ba911440471d6bb4"
+                  },
+                  "tail": {
+                    "$ref": "ticket-revision-11"
+                  }
+                },
+                {
+                  "_type": "UMLControlFlowView",
+                  "_id": "ticket-revision-43",
+                  "_parent": {
+                    "$ref": "activity-424a9c4bb3f741cf928def4c8e79603b"
+                  },
+                  "model": {
+                    "$ref": "ticket-revision-42"
+                  },
+                  "subViews": [
+                    {
+                      "_type": "EdgeLabelView",
+                      "_id": "ticket-revision-44",
+                      "_parent": {
+                        "$ref": "ticket-revision-43"
+                      },
+                      "model": {
+                        "$ref": "ticket-revision-42"
+                      },
+                      "visible": false,
+                      "font": "Arial;13;0",
+                      "left": 438,
+                      "top": 103,
+                      "height": 13,
+                      "alpha": 1.5707963267948966,
+                      "distance": 19,
+                      "hostEdge": {
+                        "$ref": "ticket-revision-43"
+                      },
+                      "edgePosition": 1,
+                      "text": ""
+                    },
+                    {
+                      "_type": "EdgeLabelView",
+                      "_id": "ticket-revision-45",
+                      "_parent": {
+                        "$ref": "ticket-revision-43"
+                      },
+                      "model": {
+                        "$ref": "ticket-revision-42"
+                      },
+                      "visible": null,
+                      "font": "Arial;13;0",
+                      "left": 438,
+                      "top": 88,
+                      "height": 13,
+                      "alpha": 1.5707963267948966,
+                      "distance": 30,
+                      "hostEdge": {
+                        "$ref": "ticket-revision-43"
+                      },
+                      "edgePosition": 1
+                    },
+                    {
+                      "_type": "EdgeLabelView",
+                      "_id": "ticket-revision-46",
+                      "_parent": {
+                        "$ref": "ticket-revision-43"
+                      },
+                      "model": {
+                        "$ref": "ticket-revision-42"
+                      },
+                      "visible": false,
+                      "font": "Arial;13;0",
+                      "left": 438,
+                      "top": 133,
+                      "height": 13,
+                      "alpha": -1.5707963267948966,
+                      "distance": 15,
+                      "hostEdge": {
+                        "$ref": "ticket-revision-43"
+                      },
+                      "edgePosition": 1
+                    }
+                  ],
+                  "font": "Arial;13;0",
+                  "lineStyle": 0,
+                  "points": "380:394;380:470",
+                  "showVisibility": true,
+                  "nameLabel": {
+                    "$ref": "ticket-revision-44"
+                  },
+                  "stereotypeLabel": {
+                    "$ref": "ticket-revision-45"
+                  },
+                  "propertyLabel": {
+                    "$ref": "ticket-revision-46"
                   },
                   "head": {
                     "$ref": "activity-446c4b570015460da27042f0fd027204"
@@ -35333,7 +35867,7 @@
           "edges": [
             {
               "_type": "UMLControlFlow",
-              "_id": "activity-68f100257ae04687bb35e18331bd00b5",
+              "_id": "ticket-revision-12",
               "_parent": {
                 "$ref": "activity-a809e8e50f4f4f618e1da2af172c70f5"
               },
@@ -35341,13 +35875,41 @@
                 "$ref": "activity-6309a1bdbccc449b8b4f491a21195668"
               },
               "target": {
-                "$ref": "activity-ba359609507242e9a9b62e21db7a2fc0"
+                "$ref": "ticket-revision-1"
               },
-              "documentation": "После узла «начало» управление переходит к узлу «Сформировать электронный билет»."
+              "documentation": "После узла «Начало» управление передаётся к узлу «Разделение»."
             },
             {
               "_type": "UMLControlFlow",
-              "_id": "activity-bf359350416240e58b99d38c10ebe98c",
+              "_id": "ticket-revision-17",
+              "_parent": {
+                "$ref": "activity-a809e8e50f4f4f618e1da2af172c70f5"
+              },
+              "source": {
+                "$ref": "ticket-revision-1"
+              },
+              "target": {
+                "$ref": "activity-ba359609507242e9a9b62e21db7a2fc0"
+              },
+              "documentation": "После узла «Разделение» управление передаётся к узлу «Сформировать электронный билет»."
+            },
+            {
+              "_type": "UMLControlFlow",
+              "_id": "ticket-revision-22",
+              "_parent": {
+                "$ref": "activity-a809e8e50f4f4f618e1da2af172c70f5"
+              },
+              "source": {
+                "$ref": "ticket-revision-1"
+              },
+              "target": {
+                "$ref": "ticket-revision-3"
+              },
+              "documentation": "После узла «Разделение» управление передаётся к узлу «Подготовить квитанцию об оплате»."
+            },
+            {
+              "_type": "UMLControlFlow",
+              "_id": "ticket-revision-27",
               "_parent": {
                 "$ref": "activity-a809e8e50f4f4f618e1da2af172c70f5"
               },
@@ -35355,13 +35917,41 @@
                 "$ref": "activity-ba359609507242e9a9b62e21db7a2fc0"
               },
               "target": {
-                "$ref": "activity-f15ea08186204c96928602f65784abdc"
+                "$ref": "ticket-revision-10"
               },
-              "documentation": "После узла «Сформировать электронный билет» управление переходит к узлу «Отправить билет и квитанцию»."
+              "documentation": "После узла «Сформировать электронный билет» управление передаётся к узлу «Синхронизация»."
             },
             {
               "_type": "UMLControlFlow",
-              "_id": "activity-fc9201c2a6d442a0a0b9a6355a458f81",
+              "_id": "ticket-revision-32",
+              "_parent": {
+                "$ref": "activity-a809e8e50f4f4f618e1da2af172c70f5"
+              },
+              "source": {
+                "$ref": "ticket-revision-3"
+              },
+              "target": {
+                "$ref": "ticket-revision-10"
+              },
+              "documentation": "После узла «Подготовить квитанцию об оплате» управление передаётся к узлу «Синхронизация»."
+            },
+            {
+              "_type": "UMLControlFlow",
+              "_id": "ticket-revision-37",
+              "_parent": {
+                "$ref": "activity-a809e8e50f4f4f618e1da2af172c70f5"
+              },
+              "source": {
+                "$ref": "ticket-revision-10"
+              },
+              "target": {
+                "$ref": "activity-f15ea08186204c96928602f65784abdc"
+              },
+              "documentation": "После узла «Синхронизация» управление передаётся к узлу «Отправить билет и квитанцию»."
+            },
+            {
+              "_type": "UMLControlFlow",
+              "_id": "ticket-revision-42",
               "_parent": {
                 "$ref": "activity-a809e8e50f4f4f618e1da2af172c70f5"
               },
@@ -35371,7 +35961,7 @@
               "target": {
                 "$ref": "activity-876298e38c9549278f6502f2627e7bfc"
               },
-              "documentation": "После узла «Отправить билет и квитанцию» управление переходит к узлу «завершение»."
+              "documentation": "После узла «Отправить билет и квитанцию» управление передаётся к узлу «Завершение»."
             }
           ],
           "groups": [
@@ -35416,6 +36006,33 @@
                     "$ref": "activity-158b54882f274f3c8b0b8f82d36dbdb4"
                   },
                   "documentation": "Завершает текущий сценарий после получения результата выбранной ветви."
+                },
+                {
+                  "_type": "UMLForkNode",
+                  "_id": "ticket-revision-1",
+                  "_parent": {
+                    "$ref": "activity-158b54882f274f3c8b0b8f82d36dbdb4"
+                  },
+                  "name": "Разделение",
+                  "documentation": "Запустить оформление билета и подготовку квитанции по подтверждённой оплате."
+                },
+                {
+                  "_type": "UMLAction",
+                  "_id": "ticket-revision-3",
+                  "_parent": {
+                    "$ref": "activity-158b54882f274f3c8b0b8f82d36dbdb4"
+                  },
+                  "name": "Подготовить квитанцию об оплате",
+                  "documentation": "Сформировать квитанцию по номеру подтверждённой транзакции, сумме и данным плательщика."
+                },
+                {
+                  "_type": "UMLJoinNode",
+                  "_id": "ticket-revision-10",
+                  "_parent": {
+                    "$ref": "activity-158b54882f274f3c8b0b8f82d36dbdb4"
+                  },
+                  "name": "Синхронизация",
+                  "documentation": "Дождаться готовности обоих документов перед отправкой."
                 }
               ],
               "documentation": "Действия участника «Система» в этом сценарии."
@@ -37447,7 +38064,7 @@
                         "$ref": "activity-f9265f8b202b4cf4a83cfcbd178e9ce8"
                       },
                       "edgePosition": 0,
-                      "text": "[завершить просмотр]"
+                      "text": "[else]"
                     },
                     {
                       "_type": "EdgeLabelView",
@@ -38040,8 +38657,8 @@
               "target": {
                 "$ref": "activity-f8cb9d05f29f40a4a56f0dcca6d1e7dd"
               },
-              "documentation": "При условии «завершить просмотр» управление передаётся к узлу «завершение».",
-              "guard": "завершить просмотр"
+              "documentation": "Ветвь по умолчанию. При условии «завершить просмотр» управление передаётся к узлу «завершение».",
+              "guard": "else"
             },
             {
               "_type": "UMLControlFlow",
@@ -39844,7 +40461,7 @@
                         "$ref": "activity-2eea369d944d43d8832e24997a2f58bf"
                       },
                       "edgePosition": 1,
-                      "text": "[операция запрещена]"
+                      "text": "[else]"
                     },
                     {
                       "_type": "EdgeLabelView",
@@ -40319,7 +40936,7 @@
                         "$ref": "activity-652027c0df5940b2bb98b9aeb34001fd"
                       },
                       "edgePosition": 1,
-                      "text": "[отмена]"
+                      "text": "[else]"
                     },
                     {
                       "_type": "EdgeLabelView",
@@ -40604,7 +41221,7 @@
                         "$ref": "activity-9b7e55f2b8814fe7be17501f26fae653"
                       },
                       "edgePosition": 1,
-                      "text": "[расчёты не завершены]"
+                      "text": "[else]"
                     },
                     {
                       "_type": "EdgeLabelView",
@@ -41109,8 +41726,8 @@
               "target": {
                 "$ref": "activity-4563049da5d04bab968661d8368d8697"
               },
-              "documentation": "При условии «операция запрещена» управление передаётся к узлу «Получить причину отказа».",
-              "guard": "операция запрещена"
+              "documentation": "Ветвь по умолчанию. При условии «операция запрещена» управление передаётся к узлу «Получить причину отказа».",
+              "guard": "else"
             },
             {
               "_type": "UMLControlFlow",
@@ -41181,8 +41798,8 @@
               "target": {
                 "$ref": "activity-c225833f09114466a224f0a813970fb6"
               },
-              "documentation": "При условии «отмена» управление передаётся к узлу «завершение».",
-              "guard": "отмена"
+              "documentation": "Ветвь по умолчанию. При условии «отмена» управление передаётся к узлу «завершение».",
+              "guard": "else"
             },
             {
               "_type": "UMLControlFlow",
@@ -41225,8 +41842,8 @@
               "target": {
                 "$ref": "activity-5fcf39dc60df4150884641b884806c27"
               },
-              "documentation": "При условии «расчёты не завершены» управление передаётся к узлу «Получить сообщение об ошибке».",
-              "guard": "расчёты не завершены"
+              "documentation": "Ветвь по умолчанию. При условии «расчёты не завершены» управление передаётся к узлу «Получить сообщение об ошибке».",
+              "guard": "else"
             },
             {
               "_type": "UMLControlFlow",
@@ -42299,7 +42916,7 @@
                         "$ref": "activity-aa5bea047bbf4472890550a4e185045e"
                       },
                       "edgePosition": 2,
-                      "text": "[перевод не требуется]"
+                      "text": "[else]"
                     },
                     {
                       "_type": "EdgeLabelView",
@@ -42806,8 +43423,8 @@
               "target": {
                 "$ref": "activity-e6f144c57d094ff2bd91f61a4fbfff7b"
               },
-              "documentation": "При условии «перевод не требуется» управление передаётся к узлу «слияние ветвей».",
-              "guard": "перевод не требуется"
+              "documentation": "Ветвь по умолчанию. При условии «перевод не требуется» управление передаётся к узлу «слияние ветвей».",
+              "guard": "else"
             },
             {
               "_type": "UMLControlFlow",
@@ -44669,7 +45286,7 @@
                         "$ref": "activity-67049f8ea1bd45d7803d24cb79311d4c"
                       },
                       "edgePosition": 1,
-                      "text": "[продажа]"
+                      "text": "[else]"
                     },
                     {
                       "_type": "EdgeLabelView",
@@ -45049,7 +45666,7 @@
                         "$ref": "activity-cc4cb4b189fe48f382f4c5a3f63d620c"
                       },
                       "edgePosition": 1,
-                      "text": "[сумма не покрыта]"
+                      "text": "[else]"
                     },
                     {
                       "_type": "EdgeLabelView",
@@ -45583,8 +46200,8 @@
               "target": {
                 "$ref": "activity-65ee0ceb108c46f8a2ddde59db419335"
               },
-              "documentation": "При условии «продажа» управление передаётся к узлу «Подобрать рейс и тариф».",
-              "guard": "продажа"
+              "documentation": "Ветвь по умолчанию. При условии «продажа» управление передаётся к узлу «Подобрать рейс и тариф».",
+              "guard": "else"
             },
             {
               "_type": "UMLControlFlow",
@@ -45640,8 +46257,8 @@
               "target": {
                 "$ref": "activity-669252afd79146e581570dff81758527"
               },
-              "documentation": "При условии «сумма не покрыта» управление передаётся к узлу «Урегулировать незавершённую оплату».",
-              "guard": "сумма не покрыта"
+              "documentation": "Ветвь по умолчанию. При условии «сумма не покрыта» управление передаётся к узлу «Урегулировать незавершённую оплату».",
+              "guard": "else"
             },
             {
               "_type": "UMLControlFlow",
@@ -47267,7 +47884,7 @@
                         "$ref": "activity-d77118b685da4f12a050a600a7183a1a"
                       },
                       "edgePosition": 1,
-                      "text": "[возврат запрещён]"
+                      "text": "[else]"
                     },
                     {
                       "_type": "EdgeLabelView",
@@ -47742,7 +48359,7 @@
                         "$ref": "activity-947badcaa169421bbb91d1a561ec8b08"
                       },
                       "edgePosition": 1,
-                      "text": "[безналичного платежа нет]"
+                      "text": "[else]"
                     },
                     {
                       "_type": "EdgeLabelView",
@@ -48217,7 +48834,7 @@
                         "$ref": "activity-fb254749805c43c99b126665cd57ed8a"
                       },
                       "edgePosition": 1,
-                      "text": "[есть ошибка]"
+                      "text": "[else]"
                     },
                     {
                       "_type": "EdgeLabelView",
@@ -48437,8 +49054,8 @@
               "target": {
                 "$ref": "activity-fe5d06a868744a829196630abad3d535"
               },
-              "documentation": "При условии «возврат запрещён» управление передаётся к узлу «Сообщить причину отказа».",
-              "guard": "возврат запрещён"
+              "documentation": "Ветвь по умолчанию. При условии «возврат запрещён» управление передаётся к узлу «Сообщить причину отказа».",
+              "guard": "else"
             },
             {
               "_type": "UMLControlFlow",
@@ -48510,8 +49127,8 @@
               "target": {
                 "$ref": "activity-674e13e3fe69452e9701d604e1cde002"
               },
-              "documentation": "При условии «безналичного платежа нет» управление передаётся к узлу «слияние ветвей».",
-              "guard": "безналичного платежа нет"
+              "documentation": "Ветвь по умолчанию. При условии «безналичного платежа нет» управление передаётся к узлу «слияние ветвей».",
+              "guard": "else"
             },
             {
               "_type": "UMLControlFlow",
@@ -48582,8 +49199,8 @@
               "target": {
                 "$ref": "activity-a3062b49af2b42d0a9e72428d89927cd"
               },
-              "documentation": "При условии «есть ошибка» управление передаётся к узлу «Зафиксировать ошибку возврата».",
-              "guard": "есть ошибка"
+              "documentation": "Ветвь по умолчанию. При условии «есть ошибка» управление передаётся к узлу «Зафиксировать ошибку возврата».",
+              "guard": "else"
             },
             {
               "_type": "UMLControlFlow",
@@ -50950,7 +51567,7 @@
                         "$ref": "activity-ba783359f0fe4ed1bde547a28bf04b87"
                       },
                       "edgePosition": 1,
-                      "text": "[билеты не проданы]"
+                      "text": "[else]"
                     },
                     {
                       "_type": "EdgeLabelView",
@@ -51615,7 +52232,7 @@
                         "$ref": "activity-1721d72c74804303810b575af3afad38"
                       },
                       "edgePosition": 1,
-                      "text": "[уведомление не требуется]"
+                      "text": "[else]"
                     },
                     {
                       "_type": "EdgeLabelView",
@@ -52018,8 +52635,8 @@
               "target": {
                 "$ref": "activity-538dbf72721548f28e29228626d96e51"
               },
-              "documentation": "При условии «билеты не проданы» управление передаётся к узлу «завершение».",
-              "guard": "билеты не проданы"
+              "documentation": "Ветвь по умолчанию. При условии «билеты не проданы» управление передаётся к узлу «завершение».",
+              "guard": "else"
             },
             {
               "_type": "UMLControlFlow",
@@ -52119,8 +52736,8 @@
               "target": {
                 "$ref": "activity-5ab649faec52456a90ed79ca4cb1ffa1"
               },
-              "documentation": "При условии «уведомление не требуется» управление передаётся к узлу «завершение».",
-              "guard": "уведомление не требуется"
+              "documentation": "Ветвь по умолчанию. При условии «уведомление не требуется» управление передаётся к узлу «завершение».",
+              "guard": "else"
             },
             {
               "_type": "UMLControlFlow",
@@ -55174,7 +55791,7 @@
                         "$ref": "activity-54cec21fc1db4c65bc6b9d80e466cc89"
                       },
                       "edgePosition": 1,
-                      "text": "[найдены ошибки]"
+                      "text": "[else]"
                     },
                     {
                       "_type": "EdgeLabelView",
@@ -55756,8 +56373,8 @@
               "target": {
                 "$ref": "activity-d0a133a13e214fa9994db376cc566940"
               },
-              "documentation": "При условии «найдены ошибки» управление передаётся к узлу «Получить замечания».",
-              "guard": "найдены ошибки"
+              "documentation": "Ветвь по умолчанию. При условии «найдены ошибки» управление передаётся к узлу «Получить замечания».",
+              "guard": "else"
             },
             {
               "_type": "UMLControlFlow",
@@ -57854,7 +58471,7 @@
                         "$ref": "activity-5ceaeeb4a24d4318899f04a40e5cdb1e"
                       },
                       "edgePosition": 1,
-                      "text": "[без разбивки]"
+                      "text": "[else]"
                     },
                     {
                       "_type": "EdgeLabelView",
@@ -58234,7 +58851,7 @@
                         "$ref": "activity-750aeddda4f649ceb9230523aad4371d"
                       },
                       "edgePosition": 1,
-                      "text": "[без сравнения]"
+                      "text": "[else]"
                     },
                     {
                       "_type": "EdgeLabelView",
@@ -58804,7 +59421,7 @@
                         "$ref": "activity-2c96ab6011404216965d5fb2653f2a4a"
                       },
                       "edgePosition": 1,
-                      "text": "[без отправки]"
+                      "text": "[else]"
                     },
                     {
                       "_type": "EdgeLabelView",
@@ -59162,8 +59779,8 @@
               "target": {
                 "$ref": "activity-f6da6a064816475fb832a7c1402ed459"
               },
-              "documentation": "При условии «без разбивки» управление передаётся к узлу «слияние ветвей».",
-              "guard": "без разбивки"
+              "documentation": "Ветвь по умолчанию. При условии «без разбивки» управление передаётся к узлу «слияние ветвей».",
+              "guard": "else"
             },
             {
               "_type": "UMLControlFlow",
@@ -59220,8 +59837,8 @@
               "target": {
                 "$ref": "activity-d14ce3a969b1484d881b5ba4a9fb89c2"
               },
-              "documentation": "При условии «без сравнения» управление передаётся к узлу «слияние ветвей».",
-              "guard": "без сравнения"
+              "documentation": "Ветвь по умолчанию. При условии «без сравнения» управление передаётся к узлу «слияние ветвей».",
+              "guard": "else"
             },
             {
               "_type": "UMLControlFlow",
@@ -59306,8 +59923,8 @@
               "target": {
                 "$ref": "activity-d93e641ead7f4985ae2326395dad576a"
               },
-              "documentation": "При условии «без отправки» управление передаётся к узлу «слияние ветвей».",
-              "guard": "без отправки"
+              "documentation": "Ветвь по умолчанию. При условии «без отправки» управление передаётся к узлу «слияние ветвей».",
+              "guard": "else"
             },
             {
               "_type": "UMLControlFlow",
