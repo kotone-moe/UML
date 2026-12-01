@@ -925,8 +925,8 @@ data.ucs.forEach((top) => {
 });
 
 /* ---------- output ---------- */
-const outDir = path.resolve(__dirname, "..");
-const mdjPath = path.join(outDir, "Продажа_авиабилетов_UseCase.mdj");
+const outDir = path.resolve(__dirname, "../../models");
+const mdjPath = path.join(outDir, "use-case-staruml7.mdj");
 fs.writeFileSync(mdjPath, JSON.stringify(project, null, "\t"), "utf8");
 
 /* ---------- documentation data ---------- */

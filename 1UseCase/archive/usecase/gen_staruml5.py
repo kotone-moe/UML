@@ -6,10 +6,10 @@ from pathlib import Path
 from xml.sax.saxutils import escape
 
 BASE = Path(__file__).resolve().parent
-ROOT = BASE.parent
-OUTPUT = ROOT / "Продажа_авиабилетов_UseCase_StarUML_5.0.2.uml"
+ROOT = BASE.parent.parent / "models"
+OUTPUT = ROOT / "use-case-staruml5.uml"
 
-project = json.loads((ROOT / "Продажа_авиабилетов_UseCase.mdj").read_text(encoding="utf-8"))
+project = json.loads((ROOT / "use-case-staruml7.mdj").read_text(encoding="utf-8"))
 domain = json.loads((BASE / "domain.json").read_text(encoding="utf-8"))
 
 
