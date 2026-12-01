@@ -6,77 +6,77 @@
       "title": "Варианты использования",
       "model": "1UseCase/models/use-case-staruml7.mdj",
       "diagram_type": "UMLUseCaseDiagram",
-      "model_sha256": "872bac5672827842486e97656a12a9eb4e8dbd3d2aaa3f9a15b93c140a1a78e1",
+      "model_sha256": "386be6fc163038f542d0e2b6bc07cfbdaa66e4881b597782710e160ac08ac6b3",
       "figures": [
         {
           "id": "use-case.overview",
           "diagram": "UseCaseDiagram 1 уровень",
           "caption": "Диаграмма вариантов использования верхнего уровня",
           "image": "1UseCase/exports/overview.png",
-          "image_sha256": "d1b29c7d6a63a2e0aae8b1892b8d4a243843aa953886aa8c826fd102c65f8297"
+          "image_sha256": "b27891d33567430c7adaf0d3d2a276ad4ccc287a1f7213b89bcb0438296bfb3c"
         },
         {
           "id": "use-case.booking",
           "diagram": "UseCaseDiagram 2 уровень Бронирование авиабилета",
           "caption": "Детализация варианта использования «Бронирование авиабилета»",
           "image": "1UseCase/exports/booking.png",
-          "image_sha256": "39a873aecb1b3738cb7c4e6b82ab2799acef51852ce22ced8b20dbe08a9d786f"
+          "image_sha256": "e4be277ba59ab9af94f8fd0b0dda9cb02ef16d3ab2040b20f2216387f91bebe9"
         },
         {
           "id": "use-case.payment",
           "diagram": "UseCaseDiagram 2 уровень Оплата авиабилета",
           "caption": "Детализация варианта использования «Оплата авиабилета»",
           "image": "1UseCase/exports/payment.png",
-          "image_sha256": "28293dfd6634f26d3bde62acf4d9e4d4807ea47d2209801aa6fe7a1318a7ee97"
+          "image_sha256": "1d496df1296dcf25a529dbcd705f0fdb2e0de8f8ca7f8c9efac24bd7b2821b3b"
         },
         {
           "id": "use-case.booking-management",
           "diagram": "UseCaseDiagram 2 уровень Управление бронированием",
           "caption": "Детализация варианта использования «Управление бронированием»",
           "image": "1UseCase/exports/booking-management.png",
-          "image_sha256": "23ce00eadb968b283946b93b86b213dde8034f08adcc79cfa76eb5531cf8a854"
+          "image_sha256": "307768914714f00c443a7860a642d06687d55b9eb7ee5ef415b3aff6a46626f7"
         },
         {
           "id": "use-case.refund-exchange",
           "diagram": "UseCaseDiagram 2 уровень Возврат и обмен авиабилета",
           "caption": "Детализация варианта использования «Возврат и обмен авиабилета»",
           "image": "1UseCase/exports/refund-exchange.png",
-          "image_sha256": "e678f94ec0b2511e7a2cc15d42c18b8651c376466b4a88a16bc6c091102fdacc"
+          "image_sha256": "270394b63d1ecc0617ad3ed50c09132c065437f124d67c46fd2ad5ad0aea5e0a"
         },
         {
           "id": "use-case.counter-service",
           "diagram": "UseCaseDiagram 2 уровень Кассовое обслуживание клиентов",
           "caption": "Детализация варианта использования «Кассовое обслуживание клиентов»",
           "image": "1UseCase/exports/counter-service.png",
-          "image_sha256": "00df64cb8a5df8e7b255b7abd805c9cded512ac60cfbd62ec499cfd6209abac3"
+          "image_sha256": "febc3f6826dfea47b87e35c3c7e923d973ed2c30948684ab330bb4ef6823e768"
         },
         {
           "id": "use-case.flight-schedule",
           "diagram": "UseCaseDiagram 2 уровень Управление расписанием рейсов",
           "caption": "Детализация варианта использования «Управление расписанием рейсов»",
           "image": "1UseCase/exports/flight-schedule.png",
-          "image_sha256": "8b799d4d7210ce01f8a1bfb06b63fe7999b44cfbbe238477b66a081d28a38032"
+          "image_sha256": "63f4ac17f22daf79fe189fa95d1eb12b29b5a230abe833271f55f19e92d7c407"
         },
         {
           "id": "use-case.fares-promotions",
           "diagram": "UseCaseDiagram 2 уровень Управление тарифами и акциями",
           "caption": "Детализация варианта использования «Управление тарифами и акциями»",
           "image": "1UseCase/exports/fares-promotions.png",
-          "image_sha256": "001bb1cb9dfc47028384b45d727d17d6e02dcad70ca693e776b4b762c22b4e7c"
+          "image_sha256": "38b6d67cbb5036a94f5bfdc069e297de092294a8842c2c116d55cb7ded6cc5ee"
         },
         {
           "id": "use-case.sales-reports",
           "diagram": "UseCaseDiagram 2 уровень Формирование отчётов о продажах",
           "caption": "Детализация варианта использования «Формирование отчётов о продажах»",
           "image": "1UseCase/exports/sales-reports.png",
-          "image_sha256": "927bfed0c08c154b0dc64cb226d6ba7ff75ed23051252684f14cbf21b8ba98e7"
+          "image_sha256": "5e9bd5e8ca9bb8aebd052e2d76f14f7a5b466149c44f57440024c4dc78bc1c99"
         },
         {
           "id": "use-case.ticket-issuance",
           "diagram": "UseCaseDiagram 2 уровень Выпуск электронного билета",
           "caption": "Детализация варианта использования «Выпуск электронного билета»",
           "image": "1UseCase/exports/ticket-issuance.png",
-          "image_sha256": "14dad8b00106086ab23c5bf2d763da1b48ee18542b28168df944e3ab146ac0a7"
+          "image_sha256": "fb89416acd81c19b078d4e919dc43f44fcc065d3f1cd79fa3df163297d8636db"
         }
       ]
     },
@@ -85,84 +85,84 @@
       "title": "Диаграммы деятельности",
       "model": "2Activity/models/airline-ticket-sales-staruml7.mdj",
       "diagram_type": "UMLActivityDiagram",
-      "model_sha256": "45f07590b81950416dcfa3ab5d9f0a471d594c92f55a7c5b2b924c57a525f753",
+      "model_sha256": "bc5aca54b340f015b18dee5ee95d4d4bfb560d4489d0102746d09deaca438202",
       "figures": [
         {
           "id": "activity.booking",
           "diagram": "Бронирование авиабилета",
           "caption": "Алгоритм реализации варианта использования «Бронирование авиабилета»",
           "image": "2Activity/exports/booking.png",
-          "image_sha256": "430083e917e222a06b019f53d417a690171828002604310b703a057cb3c89d5e"
+          "image_sha256": "848b680776d62dc933faeee750e5b7821899d1aeb99aa5a39b6f7c3b208b70c1"
         },
         {
           "id": "activity.payment",
           "diagram": "Оплата авиабилета",
           "caption": "Алгоритм реализации варианта использования «Оплата авиабилета»",
           "image": "2Activity/exports/payment.png",
-          "image_sha256": "15458e9eb173d2e3a9598e92b507ff6150285ee6696da9571db1b1f27387b7c0"
+          "image_sha256": "441fee0eb3204567f8dd0ca2438033fe9b025e6773d908b9ece7661ce12e6947"
         },
         {
           "id": "activity.ticket-issuance",
           "diagram": "Выпуск билета",
           "caption": "Алгоритм реализации варианта использования «Выпуск билета»",
           "image": "2Activity/exports/ticket-issuance.png",
-          "image_sha256": "6f4dcc7c4e0e1ba5bb87c038acdb2fae209cf96564b8b67d5cea56849a700ad2"
+          "image_sha256": "28fb4d9c7fe201e6a1e1409b6544e425fa3c62d6beef1258ac680d4a2a71c1bf"
         },
         {
           "id": "activity.booking-management",
           "diagram": "Управление бронированием",
           "caption": "Алгоритм реализации варианта использования «Управление бронированием»",
           "image": "2Activity/exports/booking-management.png",
-          "image_sha256": "88e66db63654ade140300a773368b472dcc14bcb5ad9c5542bb88e73cff1078b"
+          "image_sha256": "1931c2222d7a7977d564eedc3572bcf6ea6e27e47ce7d3d6ac0d127701138807"
         },
         {
           "id": "activity.refund-exchange",
           "diagram": "Возврат и обмен авиабилета",
           "caption": "Алгоритм реализации варианта использования «Возврат и обмен авиабилета»",
           "image": "2Activity/exports/refund-exchange.png",
-          "image_sha256": "c6cc9081423814d5ead65618e66b3a942b6c1ad4e183248b6771d10aafcfc50a"
+          "image_sha256": "8dc323d503e115432db2fe725d9fc5df375b061fc421d18a4210049e67c0270e"
         },
         {
           "id": "activity.refund-exchange-payment",
           "diagram": "Расчёты при возврате и обмене",
           "caption": "Алгоритм реализации деятельности «Расчёты при возврате и обмене»",
           "image": "2Activity/exports/refund-exchange-payment.png",
-          "image_sha256": "5a5b7044ac16fce6163012863b7677e7efeb8414693b5a85daa7887fc982a05a"
+          "image_sha256": "9bf386334349254b22ea5c4e65f9442d56849f0f914761971294b496fe01cf52"
         },
         {
           "id": "activity.counter-service",
           "diagram": "Кассовое обслуживание клиентов",
           "caption": "Алгоритм реализации варианта использования «Кассовое обслуживание клиентов»",
           "image": "2Activity/exports/counter-service.png",
-          "image_sha256": "d0370e26b42fa512c43b53e386e277c2b9a843e424d0584bd8633a90e8ebc5a6"
+          "image_sha256": "df5dc65cdc390a002b500b972a4521005436f6185189ff3064de288e9f329fca"
         },
         {
           "id": "activity.counter-refund",
           "diagram": "Возврат через кассу",
           "caption": "Алгоритм реализации деятельности «Возврат через кассу»",
           "image": "2Activity/exports/counter-refund.png",
-          "image_sha256": "2f08d39d62f89683b702cfa7f3d85614e97bff78b037b12165fdc810a1452c7b"
+          "image_sha256": "21e189e348664de3757fc43664c3bd1c213a1efd0f167bd0d8b17bdf7a098085"
         },
         {
           "id": "activity.flight-schedule",
           "diagram": "Управление расписанием рейсов",
           "caption": "Алгоритм реализации варианта использования «Управление расписанием рейсов»",
           "image": "2Activity/exports/flight-schedule.png",
-          "image_sha256": "554c1e46d1d37004b4a0cf79e9bc623c92d214d820e070beb45f227c6ea60da8"
+          "image_sha256": "7a4f4068c6f19d4a4a0fcc7ece861bf940b7fbbb9ca5e9a346f995f632112d26"
         },
         {
           "id": "activity.fares-promotions",
           "diagram": "Управление тарифами и акциями",
           "caption": "Алгоритм реализации варианта использования «Управление тарифами и акциями»",
           "image": "2Activity/exports/fares-promotions.png",
-          "image_sha256": "22b3a353a2c56f2b27525d2607ae6f06015f6fb5b6a03e854976777285f2f541"
+          "image_sha256": "a6681ee4dcda7c321a75db24222bafe02701f75d3581c0e9cdcdb7b323f124af"
         },
         {
           "id": "activity.sales-reports",
           "diagram": "Формирование отчётов о продажах",
           "caption": "Алгоритм реализации варианта использования «Формирование отчётов о продажах»",
           "image": "2Activity/exports/sales-reports.png",
-          "image_sha256": "e38e8d3fa106936500c890f918030abb81fb4ee0d436b1405ee7d39eb53e325a"
+          "image_sha256": "05cfe6fca6cc1d8004a0476bab2ff40daf8eceb47e66cbf324d9560a82c0ce3c"
         }
       ]
     }
